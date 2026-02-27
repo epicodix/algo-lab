@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.exe
+*.test
+node_modules/
+.venv/
+.idea/
+.vscode/
